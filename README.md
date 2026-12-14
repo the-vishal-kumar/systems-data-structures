@@ -34,3 +34,7 @@ Measured results: [results.md](results.md). The tests pin each property (keys mo
 ## Licence
 
 MIT
+
+## About
+
+Created and maintained by [Vishal Kumar](https://thevishalkumar.com). I write about engineering at [funGyaan](https://fungyaan.com).
